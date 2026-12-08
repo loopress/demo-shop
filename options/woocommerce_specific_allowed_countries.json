@@ -1,0 +1,8 @@
+{
+  "autoload": "on",
+  "name": "woocommerce_specific_allowed_countries",
+  "readonly": false,
+  "value": [
+    "GB"
+  ]
+}

@@ -1,0 +1,6 @@
+{
+  "autoload": "on",
+  "name": "woocommerce_thumbnail_cropping_custom_height",
+  "readonly": false,
+  "value": "5"
+}

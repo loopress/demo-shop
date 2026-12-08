@@ -1,0 +1,11 @@
+{
+  "autoload": "on",
+  "name": "woocommerce_cheque_settings",
+  "readonly": false,
+  "value": {
+    "enabled": "yes",
+    "title": "Pay when you collect",
+    "description": "Collect your order from the roastery on North Street and pay at the counter.",
+    "instructions": "Your order waits for you at 41 North Street from the afternoon after the next roast."
+  }
+}

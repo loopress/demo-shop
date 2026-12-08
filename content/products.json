@@ -1,0 +1,322 @@
+{
+  "categories": [
+    {
+      "slug": "coffee",
+      "name": "Coffee",
+      "description": "Roasted on Tuesdays and Fridays in 250 g bags, posted the same afternoon."
+    },
+    {
+      "slug": "tea",
+      "name": "Tea",
+      "description": "Loose-leaf tea in 50 g tins, bought from the same few gardens every season."
+    }
+  ],
+  "origins": [
+    {
+      "slug": "ethiopia",
+      "name": "Ethiopia"
+    },
+    {
+      "slug": "colombia",
+      "name": "Colombia"
+    },
+    {
+      "slug": "costa-rica",
+      "name": "Costa Rica"
+    },
+    {
+      "slug": "brazil",
+      "name": "Brazil"
+    },
+    {
+      "slug": "peru",
+      "name": "Peru"
+    },
+    {
+      "slug": "india",
+      "name": "India"
+    },
+    {
+      "slug": "japan",
+      "name": "Japan"
+    },
+    {
+      "slug": "china",
+      "name": "China"
+    }
+  ],
+  "products": [
+    {
+      "slug": "kochere",
+      "name": "Kochere",
+      "category": "coffee",
+      "price": "11.50",
+      "weight": "250",
+      "origin": [
+        "ethiopia"
+      ],
+      "image": "images/kochere.jpg",
+      "alt": "Roasted coffee beans, close up, glossy and evenly brown",
+      "short": "A washed Ethiopian, roasted light so the florals stay. Our filter coffee for this season.",
+      "description": "Around four hundred families grow coffee on garden plots around Kochere and deliver ripe cherry to the Biloya washing station, where it is pulped, fermented overnight and dried on raised beds for twelve days. We buy this lot through the same importer every spring.\n\nWe roast it light and drop it early: the cup is thin-bodied, sweet and fragrant, closer to a black tea than to what most people expect from coffee.",
+      "acf": {
+        "kind": "coffee",
+        "producer": "Smallholders delivering to the Biloya washing station",
+        "region": "Yirgacheffe, Ethiopia",
+        "process": "washed",
+        "roast": "light",
+        "altitude": "1,900 to 2,100 m",
+        "tasting_notes": "Bergamot, apricot, black tea",
+        "brew_note": "15 g to 250 g of water at 94 °C in a pour-over. Bloom with 40 g for 40 seconds, then pour in slow circles until 3 minutes. If it tastes sour, grind a notch finer."
+      }
+    },
+    {
+      "slug": "la-esperanza",
+      "name": "La Esperanza",
+      "category": "coffee",
+      "price": "10.00",
+      "weight": "250",
+      "origin": [
+        "colombia"
+      ],
+      "image": "images/la-esperanza.jpg",
+      "alt": "Coffee cherries from red to green on a branch, on a farm in Colombia",
+      "short": "A round, sweet Colombian from one family farm in Huila. Easy at any strength, good with milk.",
+      "description": "Don Aurelio Ortiz and his daughters farm five hectares of Caturra and Castillo above Pitalito. Cherry is picked in three passes so only ripe fruit goes to the depulper, and the parchment dries under cover on the farm's own patio.\n\nThis is the coffee most of our regulars come back for: nothing loud, a lot of sweetness, and it forgives a rushed morning.",
+      "acf": {
+        "kind": "coffee",
+        "producer": "Familia Ortiz, Finca La Esperanza",
+        "region": "Huila, Colombia",
+        "process": "washed",
+        "roast": "medium-light",
+        "altitude": "1,750 m",
+        "tasting_notes": "Red apple, panela, milk chocolate",
+        "brew_note": "Works in everything. In a cafetière: 30 g, coarse, 500 g of water just off the boil, four minutes, then press slowly."
+      }
+    },
+    {
+      "slug": "tarrazu-honey",
+      "name": "Tarrazú Honey",
+      "category": "coffee",
+      "price": "10.50",
+      "weight": "250",
+      "origin": [
+        "costa-rica"
+      ],
+      "image": "images/tarrazu-honey.jpg",
+      "alt": "Coffee cherries drying on a raised bed in front of a wooden mill house in Tarrazú",
+      "short": "Dried with some of the fruit left on the bean, so the cup is syrupy and gently citrus.",
+      "description": "In a honey process the skin of the cherry comes off but the sticky layer beneath it stays, and the beans dry in that coat for two to three weeks. The mill turns them by hand every hour of the first days.\n\nThe result has more body than a washed Costa Rican and keeps its brightness. A good first step for anyone moving from a darker roast.",
+      "acf": {
+        "kind": "coffee",
+        "producer": "Beneficio Las Lajas micro-mill",
+        "region": "Tarrazú, Costa Rica",
+        "process": "honey",
+        "roast": "medium",
+        "altitude": "1,600 m",
+        "tasting_notes": "Brown sugar, orange, almond",
+        "brew_note": "16 g to 250 g in a pour-over, slightly coarser than for Kochere, 93 °C. Also very good as a long black."
+      }
+    },
+    {
+      "slug": "hearth-espresso",
+      "name": "Hearth Espresso",
+      "category": "coffee",
+      "price": "9.50",
+      "weight": "250",
+      "origin": [
+        "brazil",
+        "colombia"
+      ],
+      "image": "images/hearth-espresso.jpg",
+      "alt": "Roasted espresso beans filling the frame, dark and matt",
+      "short": "Our house espresso: a natural Brazil for body, La Esperanza for sweetness. Made for milk.",
+      "description": "Two thirds pulped natural from Fazenda Santa Inês, one third La Esperanza from Huila. We roast the two separately and blend after, so each gets the heat it needs.\n\nIt is the coffee in the hopper at the counter on North Street. It pulls forgiving shots and stands up to a flat white.",
+      "acf": {
+        "kind": "coffee",
+        "producer": "Fazenda Santa Inês and Familia Ortiz",
+        "region": "Cerrado Mineiro and Huila",
+        "process": "blend",
+        "roast": "medium-dark",
+        "altitude": "1,100 to 1,750 m",
+        "tasting_notes": "Cocoa, hazelnut, treacle",
+        "brew_note": "18 g in, 38 g out, in 27 to 30 seconds at 93 °C. On a stovetop pot, fill the basket loosely and take it off the heat as soon as it gurgles."
+      }
+    },
+    {
+      "slug": "night-shift-decaf",
+      "name": "Night Shift Decaf",
+      "category": "coffee",
+      "price": "10.50",
+      "weight": "250",
+      "origin": [
+        "peru"
+      ],
+      "image": "images/night-shift-decaf.jpg",
+      "alt": "A handful of roasted coffee beans on a light wooden board",
+      "short": "Decaffeinated with water alone, roasted like any other coffee we sell. For the second cup of the evening.",
+      "description": "The Swiss Water method soaks green coffee in water already saturated with everything a bean contains except caffeine, so the caffeine leaves and the flavour stays. No solvents are used at any step.\n\nThe beans come from a cooperative of small farms in the north of Peru. Decaf beans are drier and roast faster, so we take this one slower than the rest.",
+      "acf": {
+        "kind": "coffee",
+        "producer": "Cooperativa Sol y Café",
+        "region": "Cajamarca, Peru",
+        "process": "swiss-water",
+        "roast": "medium",
+        "altitude": "1,800 m",
+        "tasting_notes": "Caramel, walnut, cocoa nib",
+        "brew_note": "Treat it like a regular coffee. In a cafetière, 30 g to 500 g, four minutes."
+      }
+    },
+    {
+      "slug": "darjeeling-second-flush",
+      "name": "Darjeeling Second Flush",
+      "category": "tea",
+      "price": "8.50",
+      "weight": "50",
+      "origin": [
+        "india"
+      ],
+      "image": "images/darjeeling-second-flush.jpg",
+      "alt": "Loose dark Darjeeling tea leaves piled on a pale surface",
+      "short": "The summer picking: amber, rounded, with the muscat grape note Darjeeling is known for.",
+      "description": "Picked in June, once the bushes have grown back after the spring flush. The leaf is larger and more oxidised than a first flush, and the cup is deeper and sweeter.\n\nIt takes a splash of milk well, but try it without first.",
+      "acf": {
+        "kind": "tea",
+        "producer": "Gardens of the Mirik valley",
+        "region": "Darjeeling, India",
+        "steep_temperature": "95",
+        "steep_time": "3 to 4 min",
+        "tasting_notes": "Muscatel, stone fruit, malt",
+        "brew_note": "3 g per 250 ml of water at 95 °C, 3 to 4 minutes. The same leaves give a lighter second cup."
+      }
+    },
+    {
+      "slug": "gyokuro",
+      "name": "Gyokuro",
+      "category": "tea",
+      "price": "14.00",
+      "weight": "50",
+      "origin": [
+        "japan"
+      ],
+      "image": "images/gyokuro.jpg",
+      "alt": "Bright green steeped gyokuro leaves in a blue glazed pot",
+      "short": "Shaded for three weeks before picking. Brewed cool and short, it is rich and almost savoury.",
+      "description": "Covering the bushes before the harvest slows photosynthesis and keeps the leaf full of amino acids. That is where the deep green colour and the brothy sweetness come from.\n\nA small cup is the point here: brew it strong, sip it slowly, and steep the same leaves three or four times.",
+      "acf": {
+        "kind": "tea",
+        "producer": "A family garden in Yame",
+        "region": "Fukuoka, Japan",
+        "steep_temperature": "60",
+        "steep_time": "2 min",
+        "tasting_notes": "Seaweed, sweet grass, umami",
+        "brew_note": "5 g in a small pot, 60 ml of water at 60 °C, 2 minutes. Each next steep: hotter water, shorter time."
+      }
+    },
+    {
+      "slug": "longjing",
+      "name": "Longjing",
+      "category": "tea",
+      "price": "9.00",
+      "weight": "50",
+      "origin": [
+        "china"
+      ],
+      "image": "images/longjing.jpg",
+      "alt": "Longjing leaves dry and steeped in white bowls, with a cup of pale green tea",
+      "short": "Dragon Well, pan-fired flat by hand. Nutty and clean, the green tea to start with.",
+      "description": "Longjing leaves are pressed flat against the side of a hot wok, which stops oxidation and gives the tea its toasted, chestnut sweetness. Ours is picked before the Qingming festival in early April.\n\nThe flat, jade leaves are worth watching as they open in a glass.",
+      "acf": {
+        "kind": "tea",
+        "producer": "Meijiawu village cooperative",
+        "region": "Hangzhou, China",
+        "steep_temperature": "80",
+        "steep_time": "3 min",
+        "tasting_notes": "Chestnut, toasted rice, spring greens",
+        "brew_note": "3 g in a glass of 250 ml at 80 °C. Drink when the leaves sink, top up before the glass is empty."
+      }
+    }
+  ],
+  "orders": [
+    {
+      "email": "hannah.pryce@example.org",
+      "first": "Hannah",
+      "last": "Pryce",
+      "address": "12 Raleigh Road",
+      "city": "Bristol",
+      "postcode": "BS3 1QR",
+      "status": "completed",
+      "items": [
+        [
+          "la-esperanza",
+          2
+        ],
+        [
+          "darjeeling-second-flush",
+          1
+        ]
+      ],
+      "grind": "cafetiere",
+      "shipping": "flat_rate"
+    },
+    {
+      "email": "tom.ashworth@example.org",
+      "first": "Tom",
+      "last": "Ashworth",
+      "address": "3 Marlborough Buildings",
+      "city": "Bath",
+      "postcode": "BA1 2LY",
+      "status": "processing",
+      "items": [
+        [
+          "hearth-espresso",
+          4
+        ]
+      ],
+      "grind": "whole-bean",
+      "shipping": "free_shipping"
+    },
+    {
+      "email": "priya.nair@example.org",
+      "first": "Priya",
+      "last": "Nair",
+      "address": "58 Cotham Brow",
+      "city": "Bristol",
+      "postcode": "BS6 6AW",
+      "status": "processing",
+      "items": [
+        [
+          "gyokuro",
+          1
+        ]
+      ],
+      "grind": "whole-bean",
+      "shipping": "local_pickup"
+    },
+    {
+      "email": "gareth.lewis@example.org",
+      "first": "Gareth",
+      "last": "Lewis",
+      "address": "21 Heol y Deri",
+      "city": "Cardiff",
+      "postcode": "CF14 6HF",
+      "status": "on-hold",
+      "items": [
+        [
+          "kochere",
+          1
+        ],
+        [
+          "tarrazu-honey",
+          1
+        ],
+        [
+          "longjing",
+          1
+        ]
+      ],
+      "grind": "filter",
+      "shipping": "flat_rate"
+    }
+  ]
+}

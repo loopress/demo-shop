@@ -1,0 +1,163 @@
+{
+  "key": "group_cup_profile",
+  "title": "Cup profile",
+  "fields": [
+    {
+      "key": "field_cup_kind",
+      "label": "Kind",
+      "name": "kind",
+      "type": "select",
+      "required": 1,
+      "choices": {
+        "coffee": "Coffee",
+        "tea": "Tea"
+      },
+      "default_value": "coffee",
+      "ui": 0,
+      "return_format": "value",
+      "instructions": "Decides which brewing fields below apply."
+    },
+    {
+      "key": "field_cup_producer",
+      "label": "Producer",
+      "name": "producer",
+      "type": "text",
+      "instructions": "The farm, estate or washing station: \"Familia Ortiz, Finca La Esperanza\"."
+    },
+    {
+      "key": "field_cup_region",
+      "label": "Region",
+      "name": "region",
+      "type": "text",
+      "instructions": "As it reads on the bag: \"Huila, Colombia\"."
+    },
+    {
+      "key": "field_cup_notes",
+      "label": "Tasting notes",
+      "name": "tasting_notes",
+      "type": "text",
+      "required": 1,
+      "instructions": "Three notes, comma separated: \"Red apple, panela, milk chocolate\"."
+    },
+    {
+      "key": "field_cup_process",
+      "label": "Process",
+      "name": "process",
+      "type": "select",
+      "choices": {
+        "washed": "Washed",
+        "natural": "Natural",
+        "honey": "Honey",
+        "swiss-water": "Swiss Water decaf",
+        "blend": "Blend"
+      },
+      "return_format": "label",
+      "conditional_logic": [
+        [
+          {
+            "field": "field_cup_kind",
+            "operator": "==",
+            "value": "coffee"
+          }
+        ]
+      ]
+    },
+    {
+      "key": "field_cup_roast",
+      "label": "Roast",
+      "name": "roast",
+      "type": "select",
+      "choices": {
+        "light": "Light",
+        "medium-light": "Medium light",
+        "medium": "Medium",
+        "medium-dark": "Medium dark"
+      },
+      "return_format": "label",
+      "conditional_logic": [
+        [
+          {
+            "field": "field_cup_kind",
+            "operator": "==",
+            "value": "coffee"
+          }
+        ]
+      ]
+    },
+    {
+      "key": "field_cup_altitude",
+      "label": "Altitude",
+      "name": "altitude",
+      "type": "text",
+      "instructions": "\"1,750 m\" or a range.",
+      "conditional_logic": [
+        [
+          {
+            "field": "field_cup_kind",
+            "operator": "==",
+            "value": "coffee"
+          }
+        ]
+      ]
+    },
+    {
+      "key": "field_cup_temperature",
+      "label": "Water temperature",
+      "name": "steep_temperature",
+      "type": "number",
+      "append": "°C",
+      "min": 50,
+      "max": 100,
+      "conditional_logic": [
+        [
+          {
+            "field": "field_cup_kind",
+            "operator": "==",
+            "value": "tea"
+          }
+        ]
+      ]
+    },
+    {
+      "key": "field_cup_time",
+      "label": "Steep time",
+      "name": "steep_time",
+      "type": "text",
+      "instructions": "\"3 to 4 min\".",
+      "conditional_logic": [
+        [
+          {
+            "field": "field_cup_kind",
+            "operator": "==",
+            "value": "tea"
+          }
+        ]
+      ]
+    },
+    {
+      "key": "field_cup_brew",
+      "label": "How we brew it",
+      "name": "brew_note",
+      "type": "textarea",
+      "rows": 4,
+      "new_lines": "wpautop",
+      "instructions": "Shown in the Brewing tab of the product page."
+    }
+  ],
+  "location": [
+    [
+      {
+        "param": "post_type",
+        "operator": "==",
+        "value": "product"
+      }
+    ]
+  ],
+  "menu_order": 0,
+  "position": "normal",
+  "style": "default",
+  "label_placement": "top",
+  "instruction_placement": "label",
+  "active": true,
+  "show_in_rest": 1
+}

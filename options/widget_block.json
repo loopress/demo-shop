@@ -1,0 +1,17 @@
+{
+  "autoload": "on",
+  "name": "widget_block",
+  "readonly": false,
+  "value": {
+    "10": {
+      "content": "<!-- wp:heading {\"level\":3} -->\n<h3 class=\"wp-block-heading\">The roastery</h3>\n<!-- /wp:heading -->\n\n<!-- wp:paragraph -->\n<p>41 North Street<br>Bedminster, Bristol BS3 1EN</p>\n<!-- /wp:paragraph -->\n\n<!-- wp:shortcode -->\n[roastery_hours]\n<!-- /wp:shortcode -->"
+    },
+    "11": {
+      "content": "<!-- wp:heading {\"level\":3} -->\n<h3 class=\"wp-block-heading\">Shop</h3>\n<!-- /wp:heading -->\n\n<!-- wp:list -->\n<ul class=\"wp-block-list\"><!-- wp:list-item -->\n<li><a href=\"/product-category/coffee/\">Coffee</a></li>\n<!-- /wp:list-item --><!-- wp:list-item -->\n<li><a href=\"/product-category/tea/\">Tea</a></li>\n<!-- /wp:list-item --><!-- wp:list-item -->\n<li><a href=\"/brew-guide/\">Brew guide</a></li>\n<!-- /wp:list-item --><!-- wp:list-item -->\n<li><a href=\"/my-account/\">Your account</a></li>\n<!-- /wp:list-item --></ul>\n<!-- /wp:list -->"
+    },
+    "12": {
+      "content": "<!-- wp:heading {\"level\":3} -->\n<h3 class=\"wp-block-heading\">Delivery</h3>\n<!-- /wp:heading -->\n\n<!-- wp:paragraph -->\n<p>Royal Mail Tracked 48, £3.95, free over £35. Or collect from North Street the afternoon of the roast.</p>\n<!-- /wp:paragraph -->\n\n<!-- wp:paragraph -->\n<p>Questions about an order: [roastery_phone]</p>\n<!-- /wp:paragraph -->"
+    },
+    "_multiwidget": 1
+  }
+}

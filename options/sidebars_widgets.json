@@ -1,0 +1,21 @@
+{
+  "autoload": "on",
+  "name": "sidebars_widgets",
+  "readonly": false,
+  "value": {
+    "wp_inactive_widgets": [],
+    "sidebar-1": [],
+    "header-1": [],
+    "footer-1": [
+      "block-10"
+    ],
+    "footer-2": [
+      "block-11"
+    ],
+    "footer-3": [
+      "block-12"
+    ],
+    "footer-4": [],
+    "array_version": 3
+  }
+}

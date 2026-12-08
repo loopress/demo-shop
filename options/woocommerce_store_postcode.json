@@ -1,0 +1,6 @@
+{
+  "autoload": "on",
+  "name": "woocommerce_store_postcode",
+  "readonly": false,
+  "value": "BS3 1EN"
+}

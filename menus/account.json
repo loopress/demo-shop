@@ -1,0 +1,31 @@
+{
+  "slug": "account",
+  "name": "Account",
+  "items": [
+    {
+      "type": "post_type",
+      "object": "page",
+      "objectSlug": "my-account",
+      "title": "Your account",
+      "url": null,
+      "classes": [],
+      "target": "",
+      "xfn": "",
+      "description": "",
+      "children": []
+    },
+    {
+      "type": "post_type",
+      "object": "page",
+      "objectSlug": "cart",
+      "title": "Basket",
+      "url": null,
+      "classes": [],
+      "target": "",
+      "xfn": "",
+      "description": "",
+      "children": []
+    }
+  ],
+  "warnings": []
+}
