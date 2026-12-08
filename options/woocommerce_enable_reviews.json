@@ -1,0 +1,6 @@
+{
+  "autoload": "on",
+  "name": "woocommerce_enable_reviews",
+  "readonly": false,
+  "value": "no"
+}

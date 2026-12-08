@@ -1,0 +1,13 @@
+{
+  "autoload": "on",
+  "name": "roastery_info",
+  "readonly": false,
+  "value": {
+    "roast_days": "Tuesday and Friday",
+    "weekday_hours": "Wednesday to Saturday, 8am to 4pm",
+    "sunday_hours": "Sunday, 9am to 1pm",
+    "phone": "0117 496 0832",
+    "small_order_threshold": 15,
+    "small_order_fee": 1.5
+  }
+}

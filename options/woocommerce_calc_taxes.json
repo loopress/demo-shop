@@ -1,0 +1,6 @@
+{
+  "autoload": "on",
+  "name": "woocommerce_calc_taxes",
+  "readonly": false,
+  "value": "no"
+}

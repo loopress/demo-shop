@@ -1,0 +1,6 @@
+{
+  "autoload": "on",
+  "name": "woocommerce_store_address",
+  "readonly": false,
+  "value": "41 North Street"
+}

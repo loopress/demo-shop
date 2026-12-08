@@ -1,0 +1,19 @@
+{
+  "object_type": [
+    "product"
+  ],
+  "labels": {
+    "name": "Origins",
+    "singular_name": "Origin",
+    "add_new_item": "Add new origin",
+    "edit_item": "Edit origin",
+    "all_items": "All origins"
+  },
+  "hierarchical": false,
+  "public": true,
+  "show_in_rest": true,
+  "show_admin_column": true,
+  "rewrite": {
+    "slug": "origin"
+  }
+}

@@ -1,0 +1,67 @@
+{
+  "slug": "main",
+  "name": "Main",
+  "items": [
+    {
+      "type": "custom",
+      "object": null,
+      "objectSlug": null,
+      "title": "Coffee",
+      "url": "/product-category/coffee/",
+      "classes": [],
+      "target": "",
+      "xfn": "",
+      "description": "",
+      "children": []
+    },
+    {
+      "type": "custom",
+      "object": null,
+      "objectSlug": null,
+      "title": "Tea",
+      "url": "/product-category/tea/",
+      "classes": [],
+      "target": "",
+      "xfn": "",
+      "description": "",
+      "children": []
+    },
+    {
+      "type": "post_type",
+      "object": "page",
+      "objectSlug": "brew-guide",
+      "title": "",
+      "url": null,
+      "classes": [],
+      "target": "",
+      "xfn": "",
+      "description": "",
+      "children": []
+    },
+    {
+      "type": "post_type",
+      "object": "page",
+      "objectSlug": "roastery",
+      "title": "",
+      "url": null,
+      "classes": [],
+      "target": "",
+      "xfn": "",
+      "description": "",
+      "children": []
+    },
+    {
+      "type": "post_type",
+      "object": "page",
+      "objectSlug": "visit",
+      "title": "",
+      "url": null,
+      "classes": [],
+      "target": "",
+      "xfn": "",
+      "description": "",
+      "children": []
+    }
+  ],
+  "warnings": []
+}
